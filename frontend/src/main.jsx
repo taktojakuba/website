@@ -5,6 +5,7 @@ import Whoami from './whoami.jsx'
 import Projects from './projects.jsx'
 import Contacts from './contacts.jsx'
 import ThemeToggle from './themetoggle.jsx'
+import Anime from './anime.jsx'
 import './main.css'
 
 const cursor = document.createElement('div')
@@ -66,6 +67,7 @@ createRoot(rootEl).render(
         <Projects />
         <Contacts />
       </div>
+      <Anime />
     </div>
   </StrictMode>
 )
